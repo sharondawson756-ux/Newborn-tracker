@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Log Diaper</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Log Diaper</h1>
+    <form id="diaperForm">
+      <label for="time">Time:</label>
+      <input type="time" id="time" required>
+
+      <label for="type">Type:</label>
+      <select id="type" required>
+        <option value="">Select</option>
+        <option value="Wet">Wet</option>
+        <option value="Dirty">Dirty</option>
+        <option value="Both">Both</option>
+      </select>
+
+      <label for="stool">Stool Color:</label>
+      <select id="stool" required>
+        <option value="">Select</option>
+        <option value="Normal">Normal</option>
+        <option value="Suspect">Suspect</option>
+      </select>
+
+      <button type="submit" class="button blue">Save Diaper</button>
+    </form>
+    <a href="index.html" class="summary-link">Back to Dashboard</a>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

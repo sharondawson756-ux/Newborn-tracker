@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Log Sleep</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Log Sleep</h1>
+    <form id="sleepForm">
+      <label for="start">Start Time:</label>
+      <input type="time" id="start" required>
+
+      <label for="end">End Time:</label>
+      <input type="time" id="end" required>
+
+      <label for="notes">Notes:</label>
+      <input type="text" id="notes" placeholder="Optional">
+
+      <button type="submit" class="button mustard">Save Sleep</button>
+    </form>
+    <a href="index.html" class="summary-link">Back to Dashboard</a>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

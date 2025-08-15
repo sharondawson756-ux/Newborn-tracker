@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Baby Tracker Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#f5f0e6">
+</head>
+<body>
+  <div id="offlineAlert" class="offline-alert" style="display:none;">
+    You are currently offline.
+  </div>
+
+  <div class="container">
+    <h1>Baby Tracker</h1>
+    
+    <div class="buttons">
+      <a href="feed.html" class="button peach">Log Feed</a>
+      <a href="diaper.html" class="button blue">Log Diaper</a>
+      <a href="sleep.html" class="button mustard">Log Sleep</a>
+      <a href="summary.html" class="button beige">Daily Summary</a>
+    </div>
+
+    <div class="daily-tips">
+      <h2>Daily Tip</h2>
+      <p id="tipText"></p>
+    </div>
+
+    <div class="mum-care">
+      <h2>Mum Care</h2>
+      <p id="mumCareText"></p>
+    </div>
+
+    <div class="last-entries">
+      <h2>Last Entries</h2>
+      <p id="lastFeed"></p>
+      <p id="lastDiaper"></p>
+      <p id="lastSleep"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
